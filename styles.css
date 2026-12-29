@@ -1,0 +1,30 @@
+/* Reduce top whitespace in the sidebar */
+[data-testid="stSidebar"] > div:first-child {
+    padding-top: 1.5rem;
+}
+
+/* Remove extra vertical gaps between stacked option_menu iframes */
+[data-testid="stSidebar"] iframe {
+    margin-bottom: -14px !important;
+}
+
+/* Brand Header at the top of the sidebar */
+.sidebar-header {
+    padding: 0 8px 14px 8px;
+    border-bottom: 1px solid #e2e8f0;
+    margin-bottom: 12px;
+}
+
+.sidebar-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1e293b;
+    display: block;
+}
+
+.sidebar-subtitle {
+    font-size: 11px;
+    color: #64748b;
+    margin-top: 2px;
+}
+
